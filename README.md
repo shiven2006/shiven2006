@@ -1,7 +1,7 @@
 <h1 align="center">Hi 👋, I'm Shiv</h1>
-<h3 align="center">Quantum computing learner | Android Developer</h3>
+<h3 align="center">Quantum computing learner</h3>
 
-- 🔭 I’m currently working on **Deploying my Android game**
+- 🔭 I’m currently working on ** learning ML **
 
 - 🌱 I’m currently learning **Pandas, Matlab, ML**
 
